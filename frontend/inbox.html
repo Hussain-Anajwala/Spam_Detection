@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inbox Analyzer • Email Spam Detector</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect rx='12' width='64' height='64' fill='%23121936'/%3E%3Cpath d='M10 18l22 16 22-16v28H10z' fill='%233b82f6'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <script type="module">
+      import { mountNav } from './common.js';
+      mountNav('inbox');
+    </script>
+    <div class="container">
+      <h1>Inbox Analyzer</h1>
+      <section class="auth">
+        <div id="authStatus" class="card">🔒 Not logged in</div>
+        <div class="row">
+          <button id="googleLogin" type="button">🔑 Login with Google</button>
+          <button id="logoutBtn" type="button">🚪 Logout</button>
+        </div>
+      </section>
+      <hr />
+      <section class="inbox-analyzer">
+        <div class="row">
+          <button id="loadInbox" type="button">📥 Analyze Inbox</button>
+        </div>
+        <div id="sampleList" class="list"></div>
+        <div id="sampleResults" class="list"></div>
+        <div id="summary" class="result hidden"></div>
+      </section>
+    </div>
+    <script type="module" src="inbox.js"></script>
+  </body>
+  </html>
+
+

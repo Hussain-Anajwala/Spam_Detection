@@ -1,0 +1,47 @@
+:root {
+  --bg: #0b1020;
+  --panel: #121936;
+  --text: #e6e8ef;
+  --muted: #c7cbe4;
+  --border: #2a3569;
+  --primary: #3b82f6;
+  --primary-600: #2563eb;
+  --success: #10b981;
+  --danger: #ef4444;
+}
+
+body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: var(--bg); color: var(--text); margin: 0; }
+.container { max-width: 980px; margin: 24px auto 60px; padding: 24px; background: var(--panel); border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+h1 { margin-top: 0; font-size: 28px; }
+textarea { width: 100%; height: 220px; padding: 12px; border-radius: 8px; border: 1px solid #2a3569; background: #0f1530; color: #e6e8ef; resize: vertical; }
+button { margin-top: 12px; padding: 10px 16px; background: var(--primary); color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; }
+button:hover { background: var(--primary-600); }
+.result { margin-top: 16px; padding: 12px; border-radius: 8px; font-weight: 600; }
+.hidden { display: none; }
+.spam { background: #3a0d14; color: #ff9aa2; border: 1px solid #7f1d1d; }
+.ham { background: #0a2f1e; color: #a7f3d0; border: 1px solid #065f46; }
+hr { border: none; height: 1px; background: #283255; margin: 24px 0; }
+.row { display: flex; gap: 12px; align-items: center; margin: 8px 0; }
+.list { margin-top: 12px; display: grid; gap: 12px; grid-template-columns: 1fr; }
+@media (min-width: 800px) {
+  .list { grid-template-columns: 1fr 1fr; }
+}
+.card { padding: 10px; border-radius: 8px; background: #0f1530; border: 1px solid #2a3569; }
+.muted { opacity: 0.8; }
+.toast { position: fixed; right: 16px; bottom: 16px; background: #1f2937; color: #fff; padding: 10px 14px; border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,0.35); }
+.email-subject { font-weight: 700; margin-bottom: 6px; word-break: break-word; }
+.email-body { color: #c7cbe4; white-space: pre-wrap; line-height: 1.4; max-height: 9rem; overflow: auto; border-top: 1px solid #2a3569; padding-top: 8px; }
+.badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; margin-left: 8px; }
+.badge.spam { background: #7f1d1d; color: #ff9aa2; }
+.badge.ham { background: #065f46; color: #a7f3d0; }
+
+.nav { position: sticky; top: 0; z-index: 10; background: rgba(11,16,32,0.6); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
+.nav .wrap { max-width: 980px; margin: 0 auto; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; }
+.nav a { color: var(--text); text-decoration: none; font-weight: 700; margin-right: 12px; }
+.nav .links a { opacity: 0.9; }
+.nav .links a.active { color: var(--primary); }
+
+
+
+
+

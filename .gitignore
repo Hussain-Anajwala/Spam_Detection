@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+
+# OS/Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data & artifacts
+backend/model.pkl
+backend/vectorizer.pkl
+backend/token.json
+backend/client_secret.json
+../Google_Colab/
+data/
+*.csv
+
+# Build/output
+*.log
+
+
